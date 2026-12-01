@@ -1,1 +1,29 @@
-# Apliksi-Perpustakan-digital-
+# APK PERPUSTAKAAN DIGITAL
+
+**Nama:** MUHAMAD WILDAN HAEKAL  
+**Kelas:** X-PPLG  
+**Projek:** KKA
+
+## Deskripsi
+APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna mencari dan membaca buku secara digital. Aplikasi memiliki dua jenis pengguna, yaitu User dan Admin.
+
+## Fitur Aplikasi
+
+**User:** Registrasi dan login, melihat daftar buku, mencari buku, melihat kategori buku, melihat buku populer, membaca buku, menambahkan buku ke favorit, melihat riwayat membaca, melihat profil, logout.
+
+**Admin:** Login Admin, melihat data buku, menambahkan buku, mengubah data buku, menghapus data buku, melihat daftar pengguna, memantau aktivitas membaca, melihat laporan buku populer.
+
+## Figma
+
+![Figma Mockup](figma/Figma_Mockup_Perpustakaan_Digital.png?raw=true)
+
+## Use Case Diagram
+
+![Use Case Diagram](?raw=true)
+
+## Coding Python
+
+[Perpustakaan_Digital.py](coding/Perpustakaan_Digital.py)
+
+## Teknologi
+Python, Figma, Draw.io, GitHub.
