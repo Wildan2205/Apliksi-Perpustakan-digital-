@@ -23,7 +23,7 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 
 ## Coding Python
 
-[Perpustakaan_Digital.py](coding/Perpustakaan_Digital.py)
+[Perpustakaan_Digital.py](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/65f54b2828c02dd6e1fb265d52bf7eb5d52ed532/apk%20uas.py)
 
 ## Teknologi
 Python, Figma, Draw.io, GitHub.
