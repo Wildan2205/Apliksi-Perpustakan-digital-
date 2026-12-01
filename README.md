@@ -15,7 +15,7 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 
 ## Figma
 
-![Figma Mockup](figma/Figma_Mockup_Perpustakaan_Digital.png?raw=true)
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/5691e3ae5069994d312285c414b3ef0892ef4fc5/Figma%20(UI).png?raw=true)
 
 ## Use Case Diagram
 
