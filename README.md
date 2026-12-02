@@ -3,7 +3,6 @@
 **Nama:** MUHAMAD WILDAN HAEKAL  
 **Kelas:** X-PPLG  
 **Projek:** Kejuruan PPLG  
-
 **Absen:** 21  
 
 ## Deskripsi
