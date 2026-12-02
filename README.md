@@ -19,7 +19,7 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 
 ## Use Case Diagram
 
-![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/888f2a7b09b4d664860dcb97d9c8c7574baf9a80/Use_Case_Diagram.png..png?raw=true)
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/ab0eb134e6d1c7594c419d90fe84998136d6fb41/Cuplikan%20layar%202026-12-02%20073745.png?raw=true)
 
 ## Coding Python
 
