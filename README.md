@@ -10,13 +10,26 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 ## Fitur Aplikasi
 
 **User:** Registrasi dan login, melihat daftar buku, mencari buku, melihat kategori buku, melihat buku populer, membaca buku, menambahkan buku ke favorit, melihat riwayat membaca, melihat profil, logout.
+registrasi: untuk memastikan user akan masuk ke akun yang sudah ada atau daftar akun 
+login: langkah ini untuk user milih akun yang pengen di daftar ke apk ini 
+melihat daftar buku: biar user bisa melihat daftar buku dan bisa membaca buku yang pengen dia baca
+mencari buku: ini user bisa mencari buku dari fitur yang kami sediakan agar user tidak mencari manual buku yang pengen di baca 
+melihat kategori buku: ini di buat agar metode pencarian tidak bisa mencari buku yng di ingin user ini bisa jadi salah satu atau kombinasi agar mencari agar mudah karena semua buku sudah ada di dalam kategori 
+buku populer: user bisa lihat buku yang populer di baca banyak orang 
+favorit: sih user bisa favoritkan buku yang dia sukai dan bisa baca kembali 
+riwayat: ini daftar buku yang udh di baca oleh user maupun yang di favorit atau hasil dari pencarian 
+profil: user bisa setting berbagai macam di tempat profile ini 
+logout: fitur ini buat keluar dari akun sih user 
 
 **Admin:** Login Admin, melihat data buku, menambahkan buku, mengubah data buku, menghapus data buku, melihat daftar pengguna, memantau aktivitas membaca, melihat laporan buku populer.
+login admin: admin bisa login dengan data yang sudah di tentukan 
+melihat data buku: admin bisa melihat data buku dan bisa kelola buku atau mengahapus buku atau menambahkan
+mengubah data buku: admin bisa mengubah data buku jika data buku tersebut salah 
+melihat daftar pengguna: admin bisa lihat ada brp pengguna yang menggunakan apk ini 
+memantau aktifitas membaca: admin bisa melihat seluruh pengguna yang sedang di baca dan bisa tau yang mana populer dan bisa langsung bikin buku tersebut jadi rekomendasi
 
 ## Figma
-
-![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/5691e3ae5069994d312285c414b3ef0892ef4fc5/Figma%20(UI).png?raw=true)
-
+Berikut adalah tampilan mockupnya(ui), splash , registrasi, login, Fomulir Registari kosong, Fomulir Registari peringatan, Fomulir Registari isi, beranda, favorit, riwayat, profile 
 ## Splash
 ![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/6f360d7714b7915e2f9b521a710ea644397b1bf7/Cuplikan%20layar%202026-12-02%20074518.png?raw=true)
 
@@ -47,7 +60,7 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 ## Profile
 ![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074735.png?raw=true)
 
-
+---
 ## Use Case Diagram
 
 ![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/ab0eb134e6d1c7594c419d90fe84998136d6fb41/Cuplikan%20layar%202026-12-02%20073745.png?raw=true)
