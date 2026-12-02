@@ -19,23 +19,23 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 
 ![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/6f360d7714b7915e2f9b521a710ea644397b1bf7/Cuplikan%20layar%202026-12-02%20074518.png?raw=true)
 
-![Figma Mockup](?raw=true)
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074534.png?raw=true)
+
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074547.png?raw=true)
+
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074608.png?raw=true)
+
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074624.png?raw=true)
 
 ![Figma Mockup](?raw=true)
 
-![Figma Mockup](?raw=true)
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074646.png?raw=true)
 
-![Figma Mockup](?raw=true)
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074706.png?raw=true)
 
-![Figma Mockup](?raw=true)
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074720.png?raw=true)
 
-![Figma Mockup](?raw=true)
-
-![Figma Mockup](?raw=true)
-
-![Figma Mockup](?raw=true)
-
-![Figma Mockup](?raw=true)
+![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/1246301abf528156f48f23f94f4e34e134b2c4b5/Cuplikan%20layar%202026-12-02%20074735.png?raw=true)
 
 
 ## Use Case Diagram
