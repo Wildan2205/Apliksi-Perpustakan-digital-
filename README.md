@@ -2,9 +2,9 @@
 
 **Nama:** MUHAMAD WILDAN HAEKAL  
 **Kelas:** X-PPLG  
-**Projek:** Kejuruan PPLG
-**Absen:** 21  
+**Projek:** Kejuruan PPLG  
 
+**Absen:** 21  
 
 ## Deskripsi
 APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna mencari dan membaca buku secara digital. Aplikasi memiliki dua jenis pengguna, yaitu User dan Admin.
