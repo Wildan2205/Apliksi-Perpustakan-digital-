@@ -17,6 +17,27 @@ APK Perpustakaan Digital merupakan rancangan aplikasi untuk membantu pengguna me
 
 ![Figma Mockup](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/5691e3ae5069994d312285c414b3ef0892ef4fc5/Figma%20(UI).png?raw=true)
 
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+![Figma Mockup](?raw=true)
+
+
 ## Use Case Diagram
 
 ![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/ab0eb134e6d1c7594c419d90fe84998136d6fb41/Cuplikan%20layar%202026-12-02%20073745.png?raw=true)
