@@ -69,5 +69,45 @@ Berikut adalah tampilan mockupnya(ui), splash , registrasi, login, Fomulir Regis
 
 [Perpustakaan_Digital.py](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/65f54b2828c02dd6e1fb265d52bf7eb5d52ed532/apk%20uas.py)
 
+## fitur user
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(1).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(2).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(3).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(4).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(5).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(6).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(7).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(8).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20use%20(9).png?raw=true)
+
+----
+## fitur Admin
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(1).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(2).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(3).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(4).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(5).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(6).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(7).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(8).png?raw=true)
+
+![Use Case Diagram](https://github.com/Wildan2205/Apliksi-Perpustakan-digital-/blob/286f1ed3ec441da23cb087b38d3157acfec71e5d/fitur%20admin%20(9).png?raw=true)
+
+---
 ## Teknologi
 Python, Figma, Draw.io, GitHub.
